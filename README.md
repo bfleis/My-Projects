@@ -1,2 +1,2 @@
-﻿# My-Projects
+﻿# SOLO WEB PROJECT
 bruh like omg bruh
